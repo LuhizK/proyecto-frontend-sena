@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luis Carlos Sanabria - Soluciones Tecnológicas</title>
+    
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+</head>
+<body>
+
+    <header class="container header">
+        <a class="logo" href="#inicio">
+            <img src="assets/logo.svg" alt="Logo" id="main-logo">
+        </a>
+        <nav>
+            <ul class="links-menu">
+                <li><strong><a href="#inicio">Inicio</a></strong></li>
+                <li><strong><a href="#sobre-mi">Sobre Mi</a></strong></li>
+                <li><strong><a href="#servicios">Servicios</a></strong></li>
+                <li><strong><a href="#contacto">Contácteme</a></strong></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="container perfil"></section>
+        <section id="sobre-mi" class="container sobre-mi"></section>
+        <section id="servicios" class="container servicios"></section>
+
+        <section id="contacto" class="container contacto">
+            <h2>Contácteme</h2>
+            <p>Si desea obtener más información sobre mis servicios, no dude en ponerse en contacto conmigo.</p>
+            <form id="formulario-contacto" action="https://automata.simplifay.net/webhook/3d125600-9ee3-4c79-a9c2-471676a974e9" method="post">
+                <label for="name">Nombre:</label>
+                <input type="text" id="name" name="name" required><br>
+                <label for="email">Correo Electrónico:</label>
+                <input type="email" id="email" name="email" required><br>
+                <label for="message">Mensaje:</label>
+                <textarea id="message" name="message" required></textarea><br>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <section class="container footer">
+            <p>&copy; 2026 Luis Carlos Sanabria - Simplifay. Todos los derechos reservados.</p>
+        </section>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+
+</body>
+</html>
